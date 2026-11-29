@@ -10,7 +10,7 @@ TARGET=$1
 git clone https://github.com/Microsoft/ChakraCore ch --depth=1
 cd ch
 
-./build.sh --static --embed-icu -j=$(nproc)
+./build.sh --static --embed-icu --no-jit --no-icu -j=$(nproc)
 
 mkdir ../dist
 
